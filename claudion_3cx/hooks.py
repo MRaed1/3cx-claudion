@@ -254,3 +254,13 @@ fixtures = [
     {"doctype": "Custom DocPerm", "filters": [["parent", "in", ["CX3 Queue Log", "CX3 Status Log", "CX3 Extension Status"]]]},
     {"doctype": "Property Setter", "filters": [["doc_type", "in", ["CX3 Queue Log", "CX3 Status Log", "CX3 Extension Status"]]]},
 ]
+
+fixtures += [
+    {
+        "doctype": "Custom Field",
+        "filters": [
+            ["dt", "=", "User"],
+            ["fieldname", "in", ["custom_3cx_extension", "custom_3cx_queue"]],
+        ],
+    }
+]
